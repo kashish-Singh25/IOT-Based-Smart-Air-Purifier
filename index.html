@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Air Purifier AQI Monitor</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1> Smart Air Purifier AQI Monitoring</h1>
+
+    <h2>Our Solution: Smart, Automated Air Purification</h2>
+
+<div class="grid">
+
+    <div class="box">
+        <h2>Real-time Monitoring</h2>
+        <p>Live PM2.5, PM10, temperature and humidity monitoring.</p>
+    </div>
+
+    <div class="box">
+        <h2>Automated Filtration</h2>
+        <p>Fan automatically activates based on AQI level.</p>
+    </div>
+
+    <div class="box highlight">
+        <h2>Data-Driven Insights</h2>
+        <p>Surrounding AQI calculated from sensor data.</p>
+    </div>
+
+    <div class="box">
+        <h2>Mobile / Web Dashboard</h2>
+        <p>User-friendly web interface for real-time status.</p>
+    </div>
+
+</div>
+
+<hr>
+
+<h1>Live Air Quality Dashboard</h1>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h3>PM2.5</h3>
+        <h4>15 µg/m³</h4>
+        <p id="pm25"></p>
+    </div>
+
+    <div class="card">
+        <h3>PM10</h3>
+        <h4>20 µg/m³</h4>
+        <p id="pm10"></p>
+    </div>
+
+    <div class="card">
+        <h3>Temperature</h3>
+        <h4>20 °C</h4>
+        <p id="temp"></p>
+    </div>
+
+    <div class="card">
+        <h3>Humidity</h3>
+        <h4>30%</h4>
+        <p id="humidity"></p>
+    </div>
+
+    <div class="aqi-container">
+
+        <!-- AQI BOX -->
+        <div class="aqi-box">
+            <h2>Current AQI</h2>
+            <div id="aqiValue"></div>
+            <p id="aqiStatus">Loading...</p>
+        </div>
+
+        <!-- GRAPH -->
+        <div class="graph-box">
+            <canvas id="aqi"></canvas>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <!-- <footer>
+        IoT Based Smart Air Purifier Project
+    </footer> -->
+</body>
+</html>
